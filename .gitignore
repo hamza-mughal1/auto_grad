@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Generated when you run main.py / training
+computation_graph.html
+network_graph.html
+
+.DS_Store
