@@ -32,11 +32,11 @@ You should see loss prints, a `computation_graph.html` (from the last backward p
 
 **Last backward trace (computation graph)**
 
-![Backward trace from a training step](/screenshot-1.png)
+![Backward trace from a training step](screenshot-1.png)
 
 **Network layout**
 
-![MLP as a graph](/screenshot-2.png)
+![MLP as a graph](screenshot-2.png)
 
 ---
 
